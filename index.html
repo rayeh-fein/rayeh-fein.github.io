@@ -1047,7 +1047,7 @@ const D = {
     emptyMicro: (a, b) => 'مفيش ميكروباص من ' + a + ' إلى ' + b + ' في بياناتنا. ده معناه إن بياناتنا ناقصة، مش إن مفيش ميكروباص.',
     commH: 'خطوط ميكروباص من مصادر المجتمع (غير رسمية)', commNone: (a, b) => 'لسه مفيش خط منشور له مصدر بين ' + a + ' و' + b + ' في قاعدتنا. ده مش معناه إن مفيش ميكروباص، معناه إننا لسه ملقيناش مصدر. تقدر تضيفه من تبويب "ضيف خط".', commRoute: (a, b) => 'ميكروباص من ' + a + ' إلى ' + b, commRev: 'المصدر بيذكر الخط ده من الموقف اللي في الأول. الاتجاه العكسي غالبًا موجود بس مش مذكور.', commSrc: 'المصدر:', commTag: 'غير رسمي، من قائمة منشورة',
     metroH: 'أقرب محطات مترو', metroFrom: 'عند البداية:', metroTo: 'عند الوجهة:', far: () => 'مفيش محطة قريبة', walkTxt: (m, mn) => 'حوالي ' + mn + ' دقيقة مشي', approx: 'المسافات تقريبية بالمشي.', monoH: 'مونوريل شرق النيل (مدينة نصر والقاهرة الجديدة)', monoT: 'ويكيبيديا بتقول إنه افتتح للركاب في 6 مايو 2026. محطاته في القاهرة الجديدة: وان ناينتي، المستشفى الجوي، النرجس، المستثمرين، اللوتس، جولدن سكوير، بيت الوطن. ومحطاته في مدينة نصر: استاد القاهرة (بيتقابل مع مترو الخط 3)، هشام بركات، جامعة الأزهر، الحي السابع، المشير أحمد إسماعيل، جيهان السادات، المشير طنطاوي. لسه مش محسوب في حساب الطرق عندنا لأننا ملقيناش إحداثيات موثقة لمحطاته.', monoS: 'المصدر: ويكيبيديا، مونوريل القاهرة',
-    after: 'بعد ما تنزل: ', afterWalk: (w) => 'تمشي حوالي ' + w, afterFar: () => 'المشي بعيد', orMicro: (c, d) => '<br>أو تاخد ميكروباص ناحية <bdi>' + c + '</bdi> وتنزل عند <bdi>' + d + '</bdi>',
+    after: 'بعد ما تنزل: ', afterWalk: (w) => w, afterFar: () => 'المشي بعيد', orMicro: (c, d) => '<br>أو تاخد ميكروباص ناحية <bdi>' + c + '</bdi> وتنزل عند <bdi>' + d + '</bdi>',
     walkTitle: (a, b) => 'مشي من ' + a + ' إلى ' + b, dist: 'المسافة حوالي', time: 'الوقت حوالي', steps: 'الخطوات حوالي', kcal: 'السعرات المحروقة حوالي', mUnit: 'متر', kmUnit: 'كم', minUnit: 'دقيقة', stepUnit: 'خطوة', kcalUnit: 'سعر', longWalk: 'المسافة طويلة، المشي مش عملي غالبًا.',
     famH: 'أماكن مشهورة على طريقك (لحد 400 متر من الخط)', famNone: 'مفيش أماكن مشهورة في بياناتنا قريبة من الخط ده.', famD: (d) => '(حوالي ' + d + ' متر من الطريق)',
     about: (p, s, o, a, c) => p + ' اتجاه، ' + s + ' موقف ومحطة، ' + o + ' مكان مشهور، ' + a + ' منطقة، ' + c + ' خط ميكروباص من المجتمع.',
@@ -1066,7 +1066,7 @@ const D = {
     emptyMicro: (a, b) => 'No microbus from ' + a + ' to ' + b + ' in our data. That means our data is incomplete, not that no microbus exists.',
     commH: 'Microbus routes from community sources (unofficial)', commNone: (a, b) => 'We have no sourced route between ' + a + ' and ' + b + ' yet. That does not mean there is no microbus, only that we have not found a source. You can add it from "Add a line".', commRoute: (a, b) => 'Microbus from ' + a + ' to ' + b, commRev: 'The source lists this line from the first terminal. The reverse direction likely exists but is not stated.', commSrc: 'Source:', commTag: 'Unofficial, from a published list',
     metroH: 'Nearest metro stations', metroFrom: 'Near your start:', metroTo: 'Near your destination:', far: () => 'no station nearby', walkTxt: (m, mn) => 'about ' + mn + ' min on foot', approx: 'Walking distances are approximate.', monoH: 'East Nile Monorail (Nasr City and New Cairo)', monoT: 'Wikipedia says it opened to passengers on 6 May 2026. New Cairo stations: One Ninety, Air Force Hospital, El-Nargus, Investors, Al-Lotus, Golden Square, Biet El-Watan. Nasr City stations: Cairo Stadium (connects to Metro Line 3), Hesham Barakat, Al Azhar University, 7th District, Marshal Ahmed Ismail, Jehan Sadat, Marshal Tantawi. It is not in our route planner yet because we have no verified coordinates for its stations.', monoS: 'Source: Wikipedia, Cairo Monorail',
-    after: 'After you get off: ', afterWalk: (w) => 'walk about ' + w, afterFar: () => 'walking is far', orMicro: (c, d) => '<br>or take a microbus towards <bdi>' + c + '</bdi> and get off at <bdi>' + d + '</bdi>',
+    after: 'After you get off: ', afterWalk: (w) => w, afterFar: () => 'walking is far', orMicro: (c, d) => '<br>or take a microbus towards <bdi>' + c + '</bdi> and get off at <bdi>' + d + '</bdi>',
     walkTitle: (a, b) => 'Walk from ' + a + ' to ' + b, dist: 'Distance about', time: 'Time about', steps: 'Steps about', kcal: 'Calories burned about', mUnit: 'm', kmUnit: 'km', minUnit: 'min', stepUnit: 'steps', kcalUnit: 'kcal', longWalk: 'Long distance, walking is probably not practical.',
     famH: 'Landmarks along your way (within 400 m of the line)', famNone: 'No landmarks in our data near this line.', famD: (d) => '(about ' + d + ' m from the way)',
     about: (p, s, o, a, c) => p + ' directions, ' + s + ' stops and stations, ' + o + ' landmarks, ' + a + ' areas, ' + c + ' community microbus routes.',
@@ -1109,6 +1109,7 @@ function areaName(p) { // area name for messages: typed places keep their own na
   return b ? (lang === 'ar' ? b[0] : b[1] || b[0]) : placeLabel(p);
 }
 const mins = (m) => Math.max(1, Math.round(m));
+const routeSig = (it) => { if (!it) return ''; const rides = it.legs.filter((l) => l.type === 'ride'); return rides.length ? rides.map((l) => l.pi + ':' + l.from + '-' + l.to + ':' + l.nStops).join('|') : 'walk'; };
 const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const state = { from: null, to: null, pick: null, results: [], active: 0, cat: 'fast', all: {}, walk: null, walkKey: 0 };
 const CATS = [['fast', null], ['mono', ['MONO']], ['brt', null], ['metro', ['METRO']], ['bus', ['CTA', 'CTA_M', 'MM', 'GRN', 'LTRA_M']], ['micro', ['P_O_14', 'P_B_8', 'COOP', 'BOX']], ['walk', null]];
@@ -1308,10 +1309,12 @@ function render() {
     out.insertAdjacentHTML('beforeend', '<div class="card warn">' + esc(msg) + '</div>');
     layer.clearLayers(); if (state.cat === 'micro' || state.cat === 'fast') out.insertAdjacentHTML('beforeend', communityRoutes()); return;
   }
+  const fastIt = (state.all.fast || [])[0], fastSig = fastIt ? routeSig(fastIt) : '';
   state.results.forEach((it, i) => {
     const d = document.createElement('div'); d.className = 'card' + (i === state.active ? ' active' : '');
     const rides = it.legs.filter((l) => l.type === 'ride');
-    d.innerHTML = '<div class="head"><b>' + t('approxMin', i, num(mins(it.minutes))) + '</b>' + (i === 0 && state.cat === 'fast' ? '<span class="ok">' + t('fastest') + '</span>' : '') + '</div>' +
+    const isFastest = state.cat === 'fast' ? i === 0 : (fastSig !== '' && routeSig(it) === fastSig);
+    d.innerHTML = '<div class="head"><b>' + t('approxMin', i, num(mins(it.minutes))) + '</b>' + (isFastest ? '<span class="ok">' + t('fastest') + '</span>' : '') + '</div>' +
       (rides.length ? '<ol>' + rides.map((l) => '<li><b>' + esc(title(l)) + '</b><div class="sub">' + t('ride') + ' <bdi>' + esc(sn(l.from)) + '</bdi></div><div class="sub">' + t('alight') + ' <bdi>' + esc(sn(l.to)) + '</bdi> <span class="src">' + t('nstops', num(l.nStops)) + '</span></div>' + '' + '</li>').join('') + '</ol>' + afterMetro(it) : '<div class="sub">' + t('walkOnly') + '</div>');
     d.insertAdjacentHTML('beforeend', '<div class="src"><a href="' + esc(reportUrl(t('repTitle', placeLabel(state.from), placeLabel(state.to)), t('repBody') + '\n' + rides.map((l) => title(l) + ': ' + sn(l.from) + ' -> ' + sn(l.to)).join('\n'))) + '" target="_blank" rel="noopener">' + t('repLink') + '</a></div>');
     d.onclick = () => { state.active = i; render(); };
